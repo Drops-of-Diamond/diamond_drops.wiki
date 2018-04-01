@@ -15,6 +15,10 @@ Tasks:
     - [ ] Contribute to research for further developments in the subsequent phases of the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec).
     - [ ] Research and implement further phases as outlined in the draft phase 1 spec.
 - [ ] (ongoing operation): keep track of major [Ethereum Research](https://ethresear.ch) topics, particularly those that are on the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec). But probably only do this on an as-needed basis once you get up to these topics in the development pipeline.
+
+### Further resources
+- https://medium.com/@icebearhww/ethereum-sharding-workshop-in-taipei-a44c0db8b8d9
+
 ### Non-essential tasks
 - [ ] Possibly further familiarize with the sharding implementation on top of PyEVM [here](https://github.com/ethereum/py-evm/tree/sharding). Since they are ahead in the development of sharding, it will be useful as a reference implementation, as well as because of Python's readability.
 - [ ] Possibly further familiarize with Parity. While it's probably best to understand it in detail that may not be needed. Having an idea of the overall design/structure may be sufficient. However, note that the EVM execution engine in phase 2 may be almost completely rewritten and abstracted to allow multiple execution engines.
