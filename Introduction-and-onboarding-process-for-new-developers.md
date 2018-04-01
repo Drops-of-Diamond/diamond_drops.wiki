@@ -18,6 +18,8 @@ Tasks:
 
 ### Further resources
 - https://medium.com/@icebearhww/ethereum-sharding-workshop-in-taipei-a44c0db8b8d9
+- For an introduction to WIP sharding implementations, see https://github.com/ethereum/wiki/wiki/Sharding-and-stateless-client-implementations.
+
 
 ### Non-essential tasks
 - [ ] Possibly further familiarize with the sharding implementation on top of PyEVM [here](https://github.com/ethereum/py-evm/tree/sharding). Since they are ahead in the development of sharding, it will be useful as a reference implementation, as well as because of Python's readability.
