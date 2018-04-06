@@ -1,6 +1,6 @@
 #### Contributor License Agreement
 
-By contributing to this repository, you are giving permission for your contributions to have the same copyright license used by the repository, which is the [Unlicense](https://github.com/Drops-of-Diamond/diamond_drops/blob/develop/LICENSE). 
+By contributing to this repository, you are giving permission for your contributions to have the same copyright license used by the repository, which is the [Unlicense](https://github.com/Drops-of-Diamond/diamond_drops/blob/develop/LICENSE) since the creation of the repo. Please state in your first commit that you agree to this CLA.
 
 #### Learn to use Git proficiently
   
