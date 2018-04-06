@@ -21,8 +21,8 @@ By contributing to this repository, you are giving permission for your contribut
 
   * Clone your fork of the repository (replace <USERNAME> below with your Github username):
     ```bash
-    git clone https://github.com/<USERNAME>/Diamond-drops;
-    cd Diamond-drops
+    git clone https://github.com/<USERNAME>/diamond_drops;
+    cd diamond_drops
     ```
 
   * Add the "upstream" repository to your remotes and show your list of remotes verbosely
