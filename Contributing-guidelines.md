@@ -57,7 +57,7 @@ By contributing to this repository, you are giving permission for your contribut
     git checkout develop
     ```
 
-  * Fetch latest changes from an "upstream" branch that is in progress. Let's assume the remote branch is called 'upstream/basic_cli', and map it to your local machine
+  * Fetch the latest changes from an "upstream" branch that is in progress. Let's assume the remote branch is called 'upstream/basic_cli', and map it to your local machine
     ```bash
     git fetch upstream basic_cli:basic_cli
     ```
@@ -74,24 +74,24 @@ By contributing to this repository, you are giving permission for your contribut
   
   * Make changes to the basic_cli branch
 
-  * Prior to pushing changes update the local 'develop' branch and the 'basic_cli' branch with latest changes from upstream develop
-    * Change to the 'develop' branch and fetch latest changes from upstream using rebase
+  * Prior to pushing changes update the local 'develop' branch and the 'basic_cli' branch with the latest changes from upstream develop
+    * Change to the 'develop' branch and fetch the latest changes from upstream using rebase
       ```bash
       git checkout develop
       ```
 
-    * Fetch latest changes from 'develop' branch
+    * Fetch the latest changes from 'develop' branch
       ```bash
       git pull --rebase upstream develop
       ```
 
-    * Switch back into the 'basic_cli' branch and rebase it interactively with latest changes from 'develop' branch
+    * Switch back into the 'basic_cli' branch and rebase it interactively with the latest changes from the 'develop' branch
       ```bash
       git checkout basic_cli;
       git rebase -i develop
       ```
 
-      * Important Note: If you prefer not to use Git Rebase then use Git Merge (i.e. `git merge develop` instead or similar equivalent
+      * Important Note: If you prefer not to use Git Rebase then use Git Merge (i.e. `git merge develop` instead or a similar equivalent
 
   * Push the changes that you made to a remote branch called 'basic_cli' on "origin", which is your fork of the "upstream"
     ```bash
@@ -125,23 +125,23 @@ By contributing to this repository, you are giving permission for your contribut
     git commit -m "<INSERT_YOUR_MESSAGE>"
     ```
 
-  * Prior to pushing changes update the local 'develop' branch and your current branch with latest changes from upstream 'develop' branch
-    * Change to 'develop' branch and fetch latest changes from upstream using rebase
+  * Prior to pushing changes update the local 'develop' branch and your current branch with the latest changes from upstream 'develop' branch
+    * Change to 'develop' branch and fetch the latest changes from upstream using rebase
       ```bash
       git checkout develop
       ```
 
-    * Fetch latest changes from remote develop branch
+    * Fetch the latest changes from the remote develop branch
       ```bash
       git pull --rebase upstream develop
       ```
 
-    * Switch back into your branch and rebase it interactively with latest changes from the 'develop' branch
+    * Switch back into your branch and rebase it interactively with the latest changes from the 'develop' branch
       ```bash
       git checkout basic_cli;
       git rebase -i master
       ```
-      * Important Note: If you prefer not to use Git Rebase then use Git Merge instead or similar equivalent
+      * Important Note: If you prefer not to use Git Rebase then use Git Merge instead or a similar equivalent
 
   * Push the changes that you made to a remote branch on "origin" with a name matching the branch you created, where "origin" is your fork of the "upstream" repository
     ```bash
