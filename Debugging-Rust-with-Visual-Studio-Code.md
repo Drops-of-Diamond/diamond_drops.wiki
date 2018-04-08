@@ -9,7 +9,7 @@
     {
       "type": "lldb",
       "request": "launch",
-      "name": "Debug",
+      "name": "LLDB Debug - Program - Diamond Drops",
       "program": "${workspaceFolder}/target/debug/diamond_drops",
       "args": "-mode b",
       "cwd": "${workspaceFolder}",
