@@ -12,7 +12,8 @@
       "name": "Debug",
       "program": "${workspaceFolder}/target/debug/diamond_drops",
       "args": [],
-      "cwd": "${workspaceFolder}"
+      "cwd": "${workspaceFolder}",
+      "terminal": "integrated"
     }
   ]
 }
