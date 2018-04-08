@@ -57,6 +57,11 @@ By contributing to this repository, you are giving permission for your contribut
     git checkout develop
     ```
 
+  * Fetch latest changes from all "upstream" repos
+    ```bash
+    for b in `git branch -r | grep -v -- '->'`; do git branch --track ${b##origin/} $b; done && git fetch --all && git pull --all
+    ```
+
   * Fetch the latest changes from an "upstream" branch that is in progress. Let's assume the remote branch is called 'upstream/basic_cli', and map it to your local machine
     ```bash
     git fetch upstream basic_cli:basic_cli
