@@ -11,7 +11,7 @@
       "request": "launch",
       "name": "Debug",
       "program": "${workspaceFolder}/target/debug/diamond_drops",
-      "args": [],
+      "args": "-mode b",
       "cwd": "${workspaceFolder}",
       "terminal": "integrated"
     }
