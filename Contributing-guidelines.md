@@ -57,7 +57,7 @@ By contributing to this repository, you are giving permission for your contribut
     git checkout develop
     ```
 
-  * Fetch latest changes from all "upstream" repos
+  * Fetch latest changes from all "upstream" repos. Reference: [https://stackoverflow.com/a/21189710/3208553](https://stackoverflow.com/a/21189710/3208553)
     ```bash
     for b in `git branch -r | grep -v -- '->'`; do git branch --track ${b##origin/} $b; done && git fetch --all && git pull --all
     ```
