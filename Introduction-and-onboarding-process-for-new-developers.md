@@ -5,7 +5,7 @@ If so, read [this](https://github.com/Drops-of-Diamond/Diamond-drops/wiki) first
 Tasks:
 
 - [ ] WIP: [learn Rust](https://doc.rust-lang.org/book/second-edition). (I, James, am almost finished, up to part way through chaper 19 out of 21. I will refer back to this and finish reading it on an as-needed basis.)
-- Work on tasks in [issue #13](https://github.com/Drops-of-Diamond/diamond_drops/issues/13) and other issues and projects.
+- [ ] Work on tasks in [issue #13](https://github.com/Drops-of-Diamond/diamond_drops/issues/13) and other issues and projects.
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
     - [ ] Read the codebase, issues and projects.
     - [ ] Use a test-driven development approach to aim for 100% test coverage at all times.
