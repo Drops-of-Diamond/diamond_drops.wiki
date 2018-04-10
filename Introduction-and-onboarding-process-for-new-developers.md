@@ -5,7 +5,7 @@ If so, read [this](https://github.com/Drops-of-Diamond/Diamond-drops/wiki) first
 Tasks:
 
 - [ ] WIP: [learn Rust](https://doc.rust-lang.org/book/second-edition). (I, James, am almost finished, up to part way through chaper 19 out of 21. I will refer back to this and finish reading it on an as-needed basis.)
-- [x] Read the draft [phase 1 sharding spec](https://ethresear.ch/t/sharding-phase-1-spec/).
+- 
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
     - [ ] Read the codebase, issues and projects.
     - [ ] Use a test-driven development approach to aim for 100% test coverage at all times.
@@ -17,6 +17,7 @@ Tasks:
 - [ ] (ongoing operation): keep track of major [Ethereum Research](https://ethresear.ch) topics, particularly those that are on the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec). But probably only do this on an as-needed basis once you get up to these topics in the development pipeline.
 
 ### Non-essential tasks
+- [x] Retired: Read the draft [phase 1 sharding spec](https://ethresear.ch/t/sharding-phase-1-spec-retired/1407).
 - [ ] Possibly further familiarize with the sharding implementation on top of PyEVM [here](https://github.com/ethereum/py-evm/tree/sharding). Since they are ahead in the development of sharding, it will be useful as a reference implementation, as well as because of Python's readability.
 - [ ] Possibly further familiarize with Parity. While it's probably best to understand it in detail that may not be needed. Having an idea of the overall design/structure may be sufficient. However, note that the EVM execution engine in phase 2 may be almost completely rewritten and abstracted to allow multiple execution engines.
 - [ ] This is not a high immediate priority as others have already tested Parity with EWasm: further familiarise with [EWasm](https://github.com/ewasm); and
