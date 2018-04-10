@@ -9,12 +9,13 @@ Tasks:
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
     - [ ] Read the codebase, issues and projects.
     - [ ] Use a test-driven development approach to aim for 100% test coverage at all times.
-    - [ ] Implement the draft [phase 1 sharding spec](https://ethresear.ch/t/sharding-phase-1-spec/).
+    - [ ] Implement the latest specification and plans which will be updated in [issue #13](https://github.com/Drops-of-Diamond/diamond_drops/issues/13).
     - [ ] Research how to implement a sharding networking protocol, also refer to [libp2p](https://libp2p.io/)
     - [ ] Research and implement sharding syncing methods.
     - [ ] Contribute to research for further developments in the subsequent phases of the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec).
     - [ ] Research and implement further phases as outlined in the draft phase 1 spec.
 - [ ] (ongoing operation): keep track of major [Ethereum Research](https://ethresear.ch) topics, particularly those that are on the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec). But probably only do this on an as-needed basis once you get up to these topics in the development pipeline.
+- [ ] raise funds as per [issue 18](https://github.com/Drops-of-Diamond/diamond_drops/issues/18).
 
 ### Non-essential tasks
 - [x] Retired: Read the draft [phase 1 sharding spec](https://ethresear.ch/t/sharding-phase-1-spec-retired/1407).
