@@ -1,3 +1,5 @@
+* Download CLion [https://www.jetbrains.com/clion/buy/#edition=discounts](https://www.jetbrains.com/clion/buy/#edition=discounts)
+  * Note: Discounts available such as Open Source, Student, Teacher, Startups, etc
 * Setup Rust Plugin in CLion IDE
   * CLion > CTRL+SHIFT+A > Settings > Plugins > Install JetBrains plugin.. > Rust > Restart
 
@@ -22,6 +24,27 @@
   * Add Breakpoints in your code
   * Choose Run > Debug 'debugging - <INSERT_PROJECT_NAME>'
   * Step through code in Debugging panel 
+
+* Features:
+  * Code Analysis - errors shown whilst coding
+  * Quick Documentation Popup
+  * Navigation Actions 
+    * Find Usage
+    * Go to Class
+    * Go to Super
+  * File Structure view
+  * Code Generation
+  * Refactoring
+  * Other Features - https://intellij-rust.github.io/features/
+
+  * Shortcuts Help - Help > Keymap Reference
+  * Find Action - CTRL + SHIFT + A
+  * Find Anything - SHIFT TWICE 
+  * Reformat Code - CTRL + ALT + L
+  * Code Selection 
+    * Select Block of Code 
+      * Grow/Shrink Selection - ALT + UP/DOWN
+  * Quick Documentation on Hover - FN + F1 (View > Quick Documentation)
 
 * References
   * https://blog.jetbrains.com/clion/2018/03/from-cpp-to-native-development-rust-and-fortran-plugins-in-clion/#rust
