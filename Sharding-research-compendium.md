@@ -1,5 +1,6 @@
 ### Specifications / proposed protocol architecture:
 
+* https://ethresear.ch/t/per-period-committee-snapshot/1703, particularly [Solution 3 with bitfield counting](https://ethresear.ch/t/per-period-committee-snapshot/1703/9?u=jamesray1)
 * https://ethresear.ch/t/a-general-framework-of-overhead-and-finality-time-in-sharding-and-a-proposal/1638
 * https://ethresear.ch/t/a-minimal-sharding-protocol-that-may-be-worthwhile-as-a-development-target-now/1650
 * Outdated: https://ethresear.ch/t/sharding-phase-1-spec-retired/1407. Critique of the old spec: https://ethresear.ch/t/exploring-the-proposer-collator-split/1632.
@@ -8,6 +9,7 @@
 
 * [Safe notary pool size](https://ethresear.ch/t/safe-notary-pool-size/1728)
 * [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
+* [Expanding on proposer/notary separation](https://ethresear.ch/t/expanding-on-proposer-notary-separation/1691)
 
 ### Interactive verification
 
@@ -25,11 +27,12 @@ Dfinity: https://dfinity.org/pdf-viewer/pdfs/viewer?file=../library/dfinity-cons
 
 ### Availability proofs
 
-https://ethresear.ch/t/simple-honest-majority-collation-availability-proof/1205
+* https://ethresear.ch/t/simple-honest-majority-collation-availability-proof/1205
 
 ### Off-chain schemes for faster finality and other benefits
 
-https://ethresear.ch/t/off-chain-intermediate-blocks/1680
+* https://ethresear.ch/t/off-chain-intermediate-blocks/1680
+* https://ethresear.ch/t/offchain-collation-headers/1679
 
 ### Ethereum Sharding Research Compendium
 
