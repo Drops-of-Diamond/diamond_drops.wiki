@@ -24,7 +24,7 @@ An alternative is to break up a transaction into multiple transactions after say
 
 ### Alternative protocol design and inspiration
 
-Dfinity: https://dfinity.org/pdf-viewer/pdfs/viewer?file=../library/dfinity-consensus.pdf
+* Dfinity: https://dfinity.org/pdf-viewer/pdfs/viewer?file=../library/dfinity-consensus.pdf
 
 ### Availability proofs
 
@@ -43,12 +43,12 @@ Note that most of the topics in this compendium are concerned with phase 2 and l
 
 ### Improved storage
 
-https://ethresear.ch/t/data-availability-proof-friendly-state-tree-transitions/1453/6
-https://github.com/ethereum/research/blob/master/trie_research/bintrie2/new_bintrie.py
+* https://ethresear.ch/t/data-availability-proof-friendly-state-tree-transitions/1453/6
+* https://github.com/ethereum/research/blob/master/trie_research/bintrie2/new_bintrie.py
 
 ### A sharding P2P network
 
-https://ethresear.ch/t/torus-shaped-sharding-network/1720
+* [Torus-shaped sharding network](https://ethresear.ch/t/torus-shaped-sharding-network/1720)
 
 ### Phase 2 or later
 * [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
