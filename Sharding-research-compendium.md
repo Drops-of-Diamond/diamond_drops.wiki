@@ -51,4 +51,15 @@ Note that most of the topics in this compendium are concerned with phase 2 and l
 * [Torus-shaped sharding network](https://ethresear.ch/t/torus-shaped-sharding-network/1720)
 
 ### Phase 2 or later
+#### Abstraction
 * [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
+
+#### Storage
+* https://ethresear.ch/t/a-two-layer-account-trie-inside-a-single-layer-trie/210
+* https://ethresear.ch/t/detailed-analysis-of-stateless-client-witness-size-and-gains-from-batching-and-multi-state-roots/862
+
+#### Incentivization to externalize internalities and prevent a tragedy of the commons
+* https://ethresear.ch/search?q=rent
+* https://ethresear.ch/t/incentivizing-a-robust-p2p-network-relay-layer/1438/19
+* https://ethresear.ch/t/incentives-for-running-full-ethereum-nodes/1239/35
+* https://ethresear.ch/t/incentivizing-full-state-nodes/1640
