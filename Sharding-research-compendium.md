@@ -1,10 +1,15 @@
-### Specifications:
+### Specifications / proposed protocol architecture:
 
 https://ethresear.ch/t/a-general-framework-of-overhead-and-finality-time-in-sharding-and-a-proposal/1638
 
 https://ethresear.ch/t/a-minimal-sharding-protocol-that-may-be-worthwhile-as-a-development-target-now/1650
 
 Outdated: https://ethresear.ch/t/sharding-phase-1-spec-retired/1407. Critique of the old spec: https://ethresear.ch/t/exploring-the-proposer-collator-split/1632.
+
+### Sub-specifications/proposals
+
+[Safe notary pool size](https://ethresear.ch/t/safe-notary-pool-size/1728)
+[A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
 
 ### Interactive verification
 
@@ -38,3 +43,7 @@ Note that most of the topics in this compendium are concerned with phase 2 and l
 
 https://ethresear.ch/t/data-availability-proof-friendly-state-tree-transitions/1453/6
 https://github.com/ethereum/research/blob/master/trie_research/bintrie2/new_bintrie.py
+
+### A sharding P2P network
+
+https://ethresear.ch/t/torus-shaped-sharding-network/1720
