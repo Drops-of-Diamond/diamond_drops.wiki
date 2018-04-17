@@ -4,7 +4,7 @@ https://ethresear.ch/t/a-general-framework-of-overhead-and-finality-time-in-shar
 
 https://ethresear.ch/t/a-minimal-sharding-protocol-that-may-be-worthwhile-as-a-development-target-now/1650
 
-Outdated: https://ethresear.ch/t/sharding-phase-1-spec-retired/1407
+Outdated: https://ethresear.ch/t/sharding-phase-1-spec-retired/1407. Critique of the old spec: https://ethresear.ch/t/exploring-the-proposer-collator-split/1632.
 
 ### Interactive verification
 
