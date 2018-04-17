@@ -10,6 +10,7 @@
 * [Safe notary pool size](https://ethresear.ch/t/safe-notary-pool-size/1728)
 * [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
 * [Expanding on proposer/notary separation](https://ethresear.ch/t/expanding-on-proposer-notary-separation/1691)
+* [Blob serialisation](https://ethresear.ch/t/blob-serialisation/1705)
 
 ### Interactive verification
 
