@@ -8,9 +8,9 @@
 ### Sub-specifications/proposals
 
 * [Safe notary pool size](https://ethresear.ch/t/safe-notary-pool-size/1728)
-* [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
 * [Expanding on proposer/notary separation](https://ethresear.ch/t/expanding-on-proposer-notary-separation/1691)
 * [Blob serialisation](https://ethresear.ch/t/blob-serialisation/1705)
+* [Expanding on proposer/notary separation](https://ethresear.ch/t/expanding-on-proposer-notary-separation/1691)
 
 ### Interactive verification
 
@@ -49,3 +49,6 @@ https://github.com/ethereum/research/blob/master/trie_research/bintrie2/new_bint
 ### A sharding P2P network
 
 https://ethresear.ch/t/torus-shaped-sharding-network/1720
+
+Phase 2 or later
+* [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
