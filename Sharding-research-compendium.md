@@ -50,5 +50,5 @@ https://github.com/ethereum/research/blob/master/trie_research/bintrie2/new_bint
 
 https://ethresear.ch/t/torus-shaped-sharding-network/1720
 
-Phase 2 or later
+### Phase 2 or later
 * [A recap of where we are at on account abstraction](https://ethresear.ch/t/a-recap-of-where-we-are-at-on-account-abstraction/1721)
