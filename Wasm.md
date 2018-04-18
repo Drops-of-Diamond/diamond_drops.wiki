@@ -10,5 +10,5 @@
 * https://twitter.com/paritytech/status/979027319443656704
 
 ### Go and Wasm
-* golang/go#18892
+* https://github.com/golang/go/issues/18892
 * https://github.com/go-interpreter/wagon
