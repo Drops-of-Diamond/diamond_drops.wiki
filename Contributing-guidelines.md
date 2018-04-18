@@ -15,6 +15,14 @@ By contributing to this repository, you are giving permission for your contribut
     rustup update
     ```
 
+#### Aim for test-driven development and/or 100% test coverage
+https://doc.rust-lang.org/stable/book/second-edition/ch12-04-testing-the-librarys-functionality.html
+
+#### Aim for 100% documentation coverage of every public module, trait, struct, enum, function, method, macro, and type definition
+
+https://rust-lang-nursery.github.io/api-guidelines/documentation.html
+https://doc.rust-lang.org/book/first-edition/documentation.html
+
 #### Clone a fork of the repository
 
   * Fork the repository https://github.com/Drops-of-Diamond/diamond_drops
@@ -31,7 +39,7 @@ By contributing to this repository, you are giving permission for your contribut
     git remote --verbose
     ```
 
-  * Change from the "master" branch to the "develop" branch to see the latest features that are being integrated but are not officially ready for production
+  * ~~Change from the "master" branch to the "develop" branch to see the latest features that are being integrated but are not officially ready for production~~. The develop branch is the default branch, there is no need to checkout to it.
 
 #### Run and Test the code
 
@@ -49,17 +57,9 @@ By contributing to this repository, you are giving permission for your contribut
     ```bash
     cargo test
     ```
-#### Aim for test-driven development and/or 100% test coverage
-https://doc.rust-lang.org/stable/book/second-edition/ch12-04-testing-the-librarys-functionality.html
-
-#### Aim for 100% documentation coverage of every public module, trait, struct, enum, function, method, macro, and type definition
-
-https://rust-lang-nursery.github.io/api-guidelines/documentation.html
-https://doc.rust-lang.org/book/first-edition/documentation.html
-
 #### Contribute changes to an existing remote branch by others
 
-  * Change to the "develop" branch from "master"
+  * ~~Change to the "develop" branch from "master"~~. The develop branch is the default branch, when you `cd` to the folder, the branch will be the default branch.
     ```bash
     git checkout develop
     ```
@@ -69,7 +69,7 @@ https://doc.rust-lang.org/book/first-edition/documentation.html
     for b in `git branch -r | grep -v -- '->'`; do git branch --track ${b##origin/} $b; done && git fetch --all && git pull --all
     ```
 
-  * Fetch the latest changes from an "upstream" branch that is in progress. Let's assume the remote branch is called 'upstream/basic_cli', and map it to your local machine
+  * Fetch the latest changes from an "upstream" branch that is in progress. Let's assume the remote branch is called 'upstream/basic_cli', and map it to your local machine. This is an outdated example, the `basic_cli` branch has since been merged into develop.
     ```bash
     git fetch upstream basic_cli:basic_cli
     ```
@@ -103,9 +103,9 @@ https://doc.rust-lang.org/book/first-edition/documentation.html
       git rebase -i develop
       ```
 
-      * Important Note: If you prefer not to use Git Rebase then use Git Merge (i.e. `git merge develop` instead or a similar equivalent
+      * Important Note: If you prefer not to use Git Rebase then use Git Merge (i.e. `git merge develop` instead or a similar equivalent.
 
-  * Push the changes that you made to a remote branch called 'basic_cli' on "origin", which is your fork of the "upstream"
+  * Push the changes that you made to a remote branch called 'basic_cli' on "origin", which is your fork of the "upstream".
     ```bash
     git push origin basic_cli
     ```
