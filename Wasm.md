@@ -1,6 +1,8 @@
 * http://webassembly.org
-* https://github.com/ewasm/design
 * https://hacks.mozilla.org/2018/04/hello-wasm-pack/
+
+### EWasm
+* https://github.com/ewasm/design
 
 ### Parity and Wasm
 * https://github.com/search?q=org%3Aparitytech+wasm
