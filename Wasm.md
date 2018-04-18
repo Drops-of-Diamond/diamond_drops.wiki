@@ -3,6 +3,7 @@
 
 ### EWasm
 * https://github.com/ewasm/design
+* https://github.com/ewasm
 
 ### Parity and Wasm
 * https://github.com/search?q=org%3Aparitytech+wasm
