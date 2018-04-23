@@ -162,6 +162,15 @@ https://doc.rust-lang.org/book/first-edition/documentation.html
   
   * Create a Pull Request from your remote branch of the "origin" fork into the 'develop' branch of the "upstream" for another user to accept your proposed changes
 
+#### Review or contribute changes to a Pull Request in the upstream repo
+
+```bash
+git fetch upstream pull/ID/head:BRANCHNAME
+git checkout BRANCHNAME
+```
+
+See for details: https://help.github.com/articles/checking-out-pull-requests-locally/
+
 ### If you need to change your local branch to be the same as a remote (e.g. origin or upstream) branch
 
 See https://stackoverflow.com/questions/1628088/reset-local-repository-branch-to-be-just-like-remote-repository-head.
