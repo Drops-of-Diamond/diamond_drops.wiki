@@ -171,6 +171,6 @@ git checkout BRANCHNAME
 
 See for details: https://help.github.com/articles/checking-out-pull-requests-locally/
 
-### If you need to change your local branch to be the same as a remote (e.g. origin or upstream) branch
+#### If you need to change your local branch to be the same as a remote (e.g. origin or upstream) branch
 
 See https://stackoverflow.com/questions/1628088/reset-local-repository-branch-to-be-just-like-remote-repository-head.
