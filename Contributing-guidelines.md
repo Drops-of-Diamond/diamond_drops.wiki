@@ -173,4 +173,4 @@ See for details: https://help.github.com/articles/checking-out-pull-requests-loc
 
 #### If you need to change your local branch to be the same as a remote (e.g. origin or upstream) branch
 
-See https://stackoverflow.com/posts/1628334/revisions.
+See https://stackoverflow.com/a/1628334/7438857.
