@@ -1,6 +1,6 @@
 Are you interested in making [Ethereum](https://ethereum.org/) faster and more mainstream?
 
-If so, read [this](https://github.com/Drops-of-Diamond/Diamond-drops/wiki) first.
+If so, read [this](https://github.com/Drops-of-Diamond/diamond_drops/wiki) first.
 
 Tasks:
 
