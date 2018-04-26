@@ -174,3 +174,13 @@ See for details: https://help.github.com/articles/checking-out-pull-requests-loc
 #### If you need to change your local branch to be the same as a remote (e.g. origin or upstream) branch
 
 See https://stackoverflow.com/a/1628334/7438857.
+
+Specifically, for resetting local origin develop to remote upstream develop, do:
+```
+// Save your work if needed:
+git commit -a -m "Saving my work, just in case"
+git branch my-saved-work
+
+git fetch upstream <latest commit>
+git reset --hard <latest commit>
+```
