@@ -175,12 +175,4 @@ See for details: https://help.github.com/articles/checking-out-pull-requests-loc
 
 See https://stackoverflow.com/a/1628334/7438857.
 
-Specifically, for resetting local origin develop to remote upstream develop, do:
-```
-// Save your work if needed:
-git commit -a -m "Saving my work, just in case"
-git branch my-saved-work
-
-git fetch upstream <latest commit>
-git reset --hard <latest commit>
-```
+Specifically, for resetting local origin develop to remote upstream develop and then resetting remote origin develop, see [here](https://stackoverflow.com/a/50033528/7438857).
