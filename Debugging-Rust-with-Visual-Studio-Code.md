@@ -63,6 +63,8 @@
       "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
       "cwd": "${workspaceRoot}",
       "lldbmipath": "lldb-mi",
+    /*
+    {
       "type": "lldb",
       "request": "launch",
       "name": "Debug - Mode - Notary",
@@ -71,7 +73,6 @@
       "cwd": "${workspaceFolder}",
       "terminal": "integrated"
     },
-    /*
     {
       "type": "lldb",
       "request": "launch",
