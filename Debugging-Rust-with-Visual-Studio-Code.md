@@ -11,14 +11,67 @@
   "version": "0.2.0",
   "configurations": [
     {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "cargo make test-all",
+      "arguments": "cargo make test-all",
+      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+      "linux": {
+        "terminal":"",
+      },
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "cargo make watch",
+      "arguments": "cargo make watch",
+      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+      "linux": {
+        "terminal":"",
+      },
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "cargo make n",
+      "arguments": "cargo make n",
+      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+      "linux": {
+        "terminal":"",
+      },
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "cargo make p",
+      "name": "cargo make p",
+      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "cargo make b",
+      "name": "cargo make b",
+      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
       "type": "lldb",
       "request": "launch",
-      "name": "Debug - Mode - Collator",
+      "name": "Debug - Mode - Notary",
       "program": "${workspaceFolder}/target/debug/diamond_drops",
-      "args": "-mode c",
+      "args": "-mode n",
       "cwd": "${workspaceFolder}",
       "terminal": "integrated"
     },
+    /*
     {
       "type": "lldb",
       "request": "launch",
@@ -37,6 +90,7 @@
       "cwd": "${workspaceFolder}",
       "terminal": "integrated"
     }
+    */
   ]
 }
 ```
