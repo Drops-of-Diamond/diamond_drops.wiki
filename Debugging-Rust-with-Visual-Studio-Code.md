@@ -10,21 +10,17 @@
   // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
   "version": "0.2.0",
   "configurations": [
+    // This is just for testing really;
+    // it filters out all tests in the below cli target debug binary.
     {
       "type": "lldb-mi",
       "request": "launch",
       "name": "preLaunchTask",
-      "target": "src/bin/bin.rs",//"cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
       "arguments": "preLaunchTask",
       "cwd": "${workspaceRoot}"
     },
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "name": "Launch cli tests",
-      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
-      "cwd": "${workspaceRoot}"
-    },
+    // These launch tests in each folder.
     {
       "type": "lldb-mi",
       "request": "launch",
@@ -196,7 +192,7 @@
 }
 ```
 
-* Example Build Task file **Diamond-drops/.vscode/tasks.json**. Use by going to menu: Tasks > Run Build Task
+* Following is an example Build Task file **Diamond-drops/.vscode/tasks.json**. Use by going to menu: Tasks > Run Build Task. Note that Cargo tasks are already available via Tasks > Run Task.
 ```
 {
   // See https://go.microsoft.com/fwlink/?LinkId=733558
