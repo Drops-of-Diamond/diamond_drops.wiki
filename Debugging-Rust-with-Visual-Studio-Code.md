@@ -13,9 +13,64 @@
     {
       "type": "lldb-mi",
       "request": "launch",
+      "name": "preLaunchTask",
+      "target": "src/bin/bin.rs",//"cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "arguments": "preLaunchTask",
+      "cwd": "${workspaceRoot}"
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch cli tests",
+      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "cwd": "${workspaceRoot}"
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch node tests",
+      "target": "node/target/debug/diamond_drops_node-7072f4dfac21a407",
+      "cwd": "${workspaceRoot}"
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch env tests",
+      "target": "env/target/debug/diamond_drops_env-b7af49c511cc1005",
+      "cwd": "${workspaceRoot}"
+    },
+    /* Other experiments which are old
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch cli tests old",
+      "target": "cli/target/debug/diamond_drops_cli-1511948c43191497",
+      "cwd": "${workspaceRoot}"
+    },
+    */
+    /* Other experiments which don't work
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch Program",
+      "target": "target/debug/cli",
+      "cwd": "${workspaceRoot}",
+    },
+    {
+      "type": "gdb",
+      "request": "launch",
+      "name": "Launch Program",
+      "target": "/src/bin/bin.rs",
+      "cwd": "${workspaceRoot}"
+    },
+    */
+    /*
+    {
+      "type": "lldb-mi",
+      "request": "launch",
       "name": "cargo make test-all",
       "arguments": "cargo make test-all",
-      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "target": "src/bin/bin.rs",
       "cwd": "${workspaceRoot}",
       "lldbmipath": "lldb-mi",
       "linux": {
@@ -27,7 +82,7 @@
       "request": "launch",
       "name": "cargo make watch",
       "arguments": "cargo make watch",
-      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "target": "target/debug/cli",
       "cwd": "${workspaceRoot}",
       "lldbmipath": "lldb-mi",
       "linux": {
@@ -37,37 +92,82 @@
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "cargo make n",
-      "arguments": "cargo make n",
-      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
-      "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-      "linux": {
-        "terminal":"",
-      },
-    },
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "arguments": "cargo make p",
-      "name": "cargo make p",
-      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "name": "Notary mode",
+      "arguments": "-make n",
+      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
       "cwd": "${workspaceRoot}",
       "lldbmipath": "lldb-mi",
     },
     {
       "type": "lldb-mi",
       "request": "launch",
-      "arguments": "cargo make b",
+      "name": "Proposer mode",
+      "arguments": "-mode n",
+      "target": "target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "Both modes",
       "name": "cargo make b",
-      "target": "target/debug/diamond_drops-fbaa6aa5f2262b3a",
+      "target": "target/debug/cli",
       "cwd": "${workspaceRoot}",
       "lldbmipath": "lldb-mi",
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "cargo make docs",
+      "name": "cargo make docs",
+      "target": "target/debug/cli",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+    }
+    */
     /*
     {
+      "type": "lldb-mi",
+      "request": "launch",
+      "name": "Launch Program",
+      "target": "/src/bin/bin.rs",
+      "cwd": "${workspaceRoot}"
+    },
+    */
+    /*
+    {
+      "name": "Debug",
+      "type": "gdb",
+      "request": "launch",
+      "target": "target/debug/diamond_drops",
+      "cwd": "${workspaceRoot}"
+    },
+    */
+    /*
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "mode -b",
+      "name": "Debug - Mode - Both",
+      "target": "target/debug/diamond_drops",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+    },
+    {
+      "type": "lldb-mi",
+      "request": "launch",
+      "arguments": "mode -p",
+      "name": "Debug - Mode - Proposer",
+      "target": "target/debug/diamond_drops",
+      "cwd": "${workspaceRoot}",
+      "lldbmipath": "lldb-mi",
+    },*/
+    /*
+    {
+      "name": "Debug - Mode - Notary",
       "type": "lldb",
       "request": "launch",
-      "name": "Debug - Mode - Notary",
       "program": "${workspaceFolder}/target/debug/diamond_drops",
       "args": "-mode n",
       "cwd": "${workspaceFolder}",
