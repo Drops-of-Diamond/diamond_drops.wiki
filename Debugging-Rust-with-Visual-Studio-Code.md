@@ -37,6 +37,7 @@
       "target": "env/target/debug/diamond_drops_env-b7af49c511cc1005",
       "cwd": "${workspaceRoot}"
     },
+    // Not recommended -----------------------------------------------
     /* Other experiments which are old
     {
       "type": "lldb-mi",
