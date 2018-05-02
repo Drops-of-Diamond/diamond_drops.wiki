@@ -176,3 +176,7 @@ See for details: https://help.github.com/articles/checking-out-pull-requests-loc
 See https://stackoverflow.com/a/1628334/7438857.
 
 Specifically, for resetting local origin develop to remote upstream develop and then resetting remote origin develop, see [here](https://stackoverflow.com/a/50033528/7438857).
+
+#### Merging changes from another branch, e.g. develop, while if there are any conflicts, favouring changes from that branch
+`git merge -s recursive -X theirs develop`
+Use `git merge -s recursive -X ours develop` to preserve any conflicting changes in the checked out branch.
