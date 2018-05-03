@@ -4,7 +4,7 @@ If so, it's best to read [this sharding introduction](https://github.com/ethereu
 
 Tasks:
 
-- [ ] WIP: [learn Rust](https://www.rust-lang.org/en-US/documentation.html).
+- [ ] [learn Rust](https://www.rust-lang.org/en-US/documentation.html).
 - [ ] Work on tasks in the projects and issues.
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
     - [ ] Read the codebase, issues and projects.
