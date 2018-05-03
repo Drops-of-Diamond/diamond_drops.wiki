@@ -4,7 +4,7 @@ If so, it's best to read [this sharding introduction](https://github.com/ethereu
 
 Tasks:
 
-- [ ] WIP: [learn Rust](https://doc.rust-lang.org/book/second-edition). (I, James, am almost finished, up to part way through chaper 19 out of 21. I will refer back to this and finish reading it on an as-needed basis.)
+- [ ] WIP: [learn Rust](https://doc.rust-lang.org/book/second-edition).
 - [ ] Work on tasks in [issue #13](https://github.com/Drops-of-Diamond/diamond_drops/issues/13) and other issues and projects.
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
     - [ ] Read the codebase, issues and projects.
