@@ -4,6 +4,7 @@
 * Example Debug Config file **Diamond-drops/.vscode/launch.json**. Use by going to menu: Debug > Start Debugging. Note that you shouldn't have to build the project first, as running these debuggers will just run `cargo run -mode c` for example.
 * Further information is [here](https://gitter.im/Drops-of-Diamond/Development?at=5aca2b7227c509a774ed9908). Use CTRL+P before entering `ext install <insert-extension>`.
 
+See the .vscode in this folder for the latest changes available in the develop branch.
 `/diamond_drops/.vscode/launch.json`:
 ```
 {
@@ -12,185 +13,56 @@
   // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
   "version": "0.2.0",
   "configurations": [
+
     // This is just for testing really;
     // it filters out all tests in the below cli target debug binary.
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "preLaunchTask",
-      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
-      "arguments": "preLaunchTask",
-      "cwd": "${workspaceRoot}"
-    },
-    // These launch tests in each folder.
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "name": "Launch node tests",
-      "target": "node/target/debug/diamond_drops_node-7072f4dfac21a407",
+      "name": "preLaunchTask (no arguments), will err",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}"
     },
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "Launch env tests",
-      "target": "env/target/debug/diamond_drops_env-b7af49c511cc1005",
-      "cwd": "${workspaceRoot}"
-    },
-    // Not recommended -----------------------------------------------
-    /* Other experiments which are old
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "name": "Launch cli tests old",
-      "target": "cli/target/debug/diamond_drops_cli-1511948c43191497",
-      "cwd": "${workspaceRoot}"
-    },
-    */
-    /* Other experiments which don't work
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "name": "Launch Program",
-      "target": "target/debug/cli",
+      "name": "mode -b",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}",
+      "arguments": "mode -b"
     },
-    {
-      "type": "gdb",
-      "request": "launch",
-      "name": "Launch Program",
-      "target": "/src/bin/bin.rs",
-      "cwd": "${workspaceRoot}"
-    },
-    */
-    /*
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "cargo make test-all",
-      "arguments": "cargo make test-all",
-      "target": "src/bin/bin.rs",
+      "name": "mode -n",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-      "linux": {
-        "terminal":"",
-      },
+      "arguments": "mode -n"
     },
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "cargo make watch",
-      "arguments": "cargo make watch",
-      "target": "target/debug/cli",
+      "name": "mode -p",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-      "linux": {
-        "terminal":"",
-      },
+      "arguments": "mode -p"
     },
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "Notary mode",
-      "arguments": "-make n",
-      "target": "cli/target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "name": "mode -h",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
+      "arguments": "mode -h"
     },
     {
       "type": "lldb-mi",
       "request": "launch",
-      "name": "Proposer mode",
-      "arguments": "-mode n",
-      "target": "target/debug/diamond_drops_cli-09a8a80ea507ccf8",
+      "name": "mode -v",
+      "target": "./target/debug/cli",
       "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
+      "arguments": "mode -v"
     },
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "arguments": "Both modes",
-      "name": "cargo make b",
-      "target": "target/debug/cli",
-      "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-    },
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "arguments": "cargo make docs",
-      "name": "cargo make docs",
-      "target": "target/debug/cli",
-      "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-    }
-    */
-    /*
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "name": "Launch Program",
-      "target": "/src/bin/bin.rs",
-      "cwd": "${workspaceRoot}"
-    },
-    */
-    /*
-    {
-      "name": "Debug",
-      "type": "gdb",
-      "request": "launch",
-      "target": "target/debug/diamond_drops",
-      "cwd": "${workspaceRoot}"
-    },
-    */
-    /*
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "arguments": "mode -b",
-      "name": "Debug - Mode - Both",
-      "target": "target/debug/diamond_drops",
-      "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-    },
-    {
-      "type": "lldb-mi",
-      "request": "launch",
-      "arguments": "mode -p",
-      "name": "Debug - Mode - Proposer",
-      "target": "target/debug/diamond_drops",
-      "cwd": "${workspaceRoot}",
-      "lldbmipath": "lldb-mi",
-    },*/
-    /*
-    {
-      "name": "Debug - Mode - Notary",
-      "type": "lldb",
-      "request": "launch",
-      "program": "${workspaceFolder}/target/debug/diamond_drops",
-      "args": "-mode n",
-      "cwd": "${workspaceFolder}",
-      "terminal": "integrated"
-    },
-    {
-      "type": "lldb",
-      "request": "launch",
-      "name": "Debug - Mode - Proposer",
-      "program": "${workspaceFolder}/target/debug/diamond_drops",
-      "args": "-mode p",
-      "cwd": "${workspaceFolder}",
-      "terminal": "integrated"
-    },
-    {
-      "type": "lldb",
-      "request": "launch",
-      "name": "Debug - Mode - Both",
-      "program": "${workspaceFolder}/target/debug/diamond_drops",
-      "args": "-mode b",
-      "cwd": "${workspaceFolder}",
-      "terminal": "integrated"
-    }
-    */
   ]
 }
 ```
@@ -239,6 +111,36 @@
         "label": "cargo make test-all",
         "args": [
           "cargo","make", "test-all"
+        ],
+        "group":  "test",
+        "problemMatcher": [
+          "$rustc"
+        ]
+      },
+      {
+        "label": "cargo make test-node",
+        "args": [
+          "cargo","make", "test-node"
+        ],
+        "group":  "test",
+        "problemMatcher": [
+          "$rustc"
+        ]
+      },
+      {
+        "label": "cargo make test-cli",
+        "args": [
+          "cargo","make", "test-cli"
+        ],
+        "group":  "test",
+        "problemMatcher": [
+          "$rustc"
+        ]
+      },
+      {
+        "label": "cargo make test-env",
+        "args": [
+          "cargo","make", "test-env"
         ],
         "group":  "test",
         "problemMatcher": [
