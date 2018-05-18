@@ -18,6 +18,8 @@ By contributing to this repository, you are giving permission for your contribut
 #### Aim for test-driven development and/or 100% test coverage
 https://doc.rust-lang.org/stable/book/second-edition/ch12-04-testing-the-librarys-functionality.html
 
+Includes unit tests and integration test. Write a test, make it fail, then write some code to get it to pass, then iterate.
+
 #### Aim for 100% documentation coverage of every public module, trait, struct, enum, function, method, macro, and type definition
 
 https://rust-lang-nursery.github.io/api-guidelines/documentation.html
