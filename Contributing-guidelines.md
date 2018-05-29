@@ -22,8 +22,8 @@ Includes unit tests and integration test. Write a test, make it fail, then write
 
 #### Aim for 100% documentation coverage of every public module, trait, struct, enum, function, method, macro, and type definition
 
-https://rust-lang-nursery.github.io/api-guidelines/documentation.html
-https://doc.rust-lang.org/book/first-edition/documentation.html
+* https://rust-lang-nursery.github.io/api-guidelines/documentation.html
+* https://doc.rust-lang.org/book/first-edition/documentation.html
 
 #### Clone a fork of the repository
 
