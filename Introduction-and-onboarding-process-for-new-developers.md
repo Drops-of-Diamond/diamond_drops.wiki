@@ -7,13 +7,13 @@ Tasks:
 - [ ] [learn Rust](https://www.rust-lang.org/en-US/documentation.html).
 - [ ] Work on tasks in the projects and issues.
 - [x] Start building sharding and Ethereum 2.0 in this repo, which involves:
+    - [ ] Learn about sharding [here](https://github.com/ethereum/wiki/wiki/Sharding-introduction-R&D-compendium).
     - [ ] Read the codebase, issues and projects.
     - [ ] Use a test-driven development approach to aim for 100% test coverage at all times.
     - [ ] Implement the latest specification and plans which will be updated in [issue #13](https://github.com/Drops-of-Diamond/diamond_drops/issues/13).
     - [ ] Research how to implement a sharding networking protocol, also refer to [libp2p](https://libp2p.io/)
     - [ ] Research and implement sharding syncing methods.
-    - [ ] Contribute to research for further developments in the subsequent phases of the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec).
-    - [ ] Research and implement further phases as outlined in the draft phase 1 spec.
+    - [ ] Contribute to research for further developments in the subsequent phases of the [sharding roadmap](https://github.com/ethereum/wiki/wiki/Sharding-roadmap).
 - [ ] (ongoing operation): keep track of major [Ethereum Research](https://ethresear.ch) topics, particularly those that are on the [sharding roadmap](https://ethresear.ch/t/sharding-phase-1-spec). But probably only do this on an as-needed basis once you get up to these topics in the development pipeline.
 - [ ] raise funds as per [issue 18](https://github.com/Drops-of-Diamond/diamond_drops/issues/18).
 
