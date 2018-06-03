@@ -2,5 +2,7 @@
 
 Josiah (@ChosunOne) [joined in late March](https://gitter.im/Drops-of-Diamond/Development?at=5abaf713458cbde55782c78a), followed by Luke Schoen (@ltfschoen) shortly after in early April. Josiah works full-time at Glosfer (in order to stay in Korea to get visa sponsorship) since May 8, while he left his previous full-time job shortly after joining. Luke has been involved with the blockchain and software industries for years, for details, see his [LinkedIn profile](https://www.linkedin.com/in/ltfschoen/).
 
+Tim Siwula (@tcsiwula) has also contributed.
+
 Contributors are encouraged to keep a record of your work in a timesheet, it will help as evidence for backpayments if we get revenue such as from a [grant](https://github.com/Drops-of-Diamond/diamond_drops/issues/18#issuecomment-390140108). You can James's timesheet as a template if you wish.
 
