@@ -26,7 +26,19 @@ This is defined by the end use. So we can let dapp developers use what is availa
 - WebRTC used for real-time interactive media applications such as video conferencing and [livepeer](https://livepeer.org/); 
 - [SCTP](https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol) would also be useful for livepeer and other multihoming applications like videoconferencing, as well as, like UDP, performance oriented applications. Note that WebRTC uses SCTP. Useful and was initially mainly used for telecom applications. Needs to be over UDP as OSes don't support direct SCTP transmission. Also used for mediating network access in the [Diameter protocol](https://en.wikipedia.org/wiki/Diameter_(protocol)), and for [reliable server pooling](https://en.wikipedia.org/wiki/Reliable_Server_Pooling) (less useful for P2P).
 - TCP Remy; UDT; UTP
-    iii) What is an example scenarios where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the a transport protocol in the network layer of the communication model?
+
+    iii) What is an example scenario where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the transport protocol in the network layer of the communication model?
+
+Like above, UDP is not implemented in rust-libp2p. Unreliable datagram protocols are used in many applications where performance is is more important than reliability.
+
+> UDP is suitable for purposes where error checking and correction are either not necessary or are performed in the application; UDP avoids the overhead of such processing in the protocol stack. Time-sensitive applications often use UDP because dropping packets is preferable to waiting for packets delayed due to retransmission, which may not be an option in a real-time system. — https://en.wikipedia.org/wiki/User_Datagram_Protocol
+
+> Numerous key Internet applications use UDP, including: the Domain Name System (DNS), where queries must be fast and only consist of a single request followed by a single reply packet, the Simple Network Management Protocol (SNMP), the Routing Information Protocol (RIP)[1] and the Dynamic Host Configuration Protocol (DHCP).
+>
+> Voice and video traffic is generally transmitted using UDP. Real-time video and audio streaming protocols are designed to handle occasional lost packets, so only slight degradation in quality occurs, rather than large delays if lost packets were retransmitted. Because both TCP and UDP run over the same network, many businesses are finding that a recent increase in UDP traffic from these real-time applications is hindering the performance of applications using TCP, such as point of sale, accounting, and database systems. When TCP detects packet loss, it will throttle back its data rate usage. Since both real-time and business applications are important to businesses, developing quality of service solutions is seen as crucial by some.[10]
+>
+> Some VPN systems such as OpenVPN may use UDP while implementing reliable connections and error checking at the application level.— https://en.wikipedia.org/wiki/User_Datagram_Protocol#Applications
+
     iv) What protocol(s) would we be mounting on top of libp2p with the connection?
     v) What type of connection would we be using?
     vi) What platforms and network setups will we need to libp2p to support?
