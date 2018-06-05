@@ -26,7 +26,8 @@ This is defined by the end use. So we can let dapp developers use what is availa
 - see [here](https://www.infoworld.com/article/2609720/application-development/9-killer-uses-for-websockets.html) for 9 applications of WebSockets, similarly used for real-time applications—note that this is outdated and WebRTC is now probably a more suitable choice than WebSockets (although being able to provide support for protocols that may be considered to be superceded is important); none of the following are implemented by rust-libp2p
 - WebRTC used for real-time interactive media applications such as video conferencing and [livepeer](https://livepeer.org/); 
 - [SCTP](https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol) would also be useful for livepeer and other multihoming applications like videoconferencing, as well as, like UDP, performance oriented applications. Note that WebRTC uses SCTP. Useful and was initially mainly used for telecom applications. Needs to be over UDP as OSes don't support direct SCTP transmission. Also used for mediating network access in the [Diameter protocol](https://en.wikipedia.org/wiki/Diameter_(protocol)), and for [reliable server pooling](https://en.wikipedia.org/wiki/Reliable_Server_Pooling) (less useful for P2P).
-- TCP Remy; UDT; UTP
+- [TCP Remy](http://web.mit.edu/remy/) looks interesting!
+- UDT; UTP
 
   iii) What is an example scenario where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the transport protocol in the network layer of the communication model?
 
