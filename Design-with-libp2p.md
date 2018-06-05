@@ -39,6 +39,8 @@ Like above, UDP is not implemented in rust-libp2p. Unreliable datagram protocols
 >
 > Some VPN systems such as OpenVPN may use UDP while implementing reliable connections and error checking at the application level.— https://en.wikipedia.org/wiki/User_Datagram_Protocol#Applications
 
+UDP could be used for ENS (that said with not being an expert with ENS or DNS), as well as with the above mentioned applications.
+
     iv) What protocol(s) would we be mounting on top of libp2p with the connection?
     v) What type of connection would we be using?
     vi) What platforms and network setups will we need to libp2p to support?
