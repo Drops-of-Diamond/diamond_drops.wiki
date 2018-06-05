@@ -1,4 +1,4 @@
-From https://github.com/Drops-of-Diamond/diamond_drops/issues/34#issuecomment-388055539
+Questions are originally from https://github.com/Drops-of-Diamond/diamond_drops/issues/34#issuecomment-388055539
 
 Please review the following questions that I've prepared after reading through the libp2p spec at https://github.com/libp2p/specs. Try to challenge/answer the questions collectively as a team:
 
@@ -12,9 +12,20 @@ Generally I would say that we try to use the [modules/crates implemented in Rust
 2) What collection of transport protocols will we be running libp2p protocol over?
 * Reference: https://github.com/libp2p/specs/blob/master/3-requirements.md#31-transport-agnostic
 
+As noted above, I expect that `libp2p-tcp-transport` with TCP/IP should suffice; WebSockets is also implemented and can be used for real-time data transfer between hosts.
+
 3)
     i) What port(s) will we use on the libp2p network layer to perform operations for each of the transport protocols that we’ll be using?
+
+For TCP, 443 for HTTP over TLS (HTTPS) and 80 for HTTP. [Websockets can also work over these ports](https://en.wikipedia.org/wiki/WebSocket).
+
     ii) What is an example scenario where we’ll be protocol multiplexing multiple transport protocols (i.e. UTP, UDT, WebSockets, SCTP, WebRTC, TCP Remy) through a single port?
+This is defined by the end use. Since Ethereum can be used for virtually any economic or governance tx, I imagine that there would be many examples where multiplexing would be useful, e.g.:
+- TCP/IP for conventional web browsing (e.g. in Mist); 
+- see [here](https://www.infoworld.com/article/2609720/application-development/9-killer-uses-for-websockets.html) for 9 applications of WebSockets, similarly used for real-time applications—note that this is outdated and WebRTC is now probably a more suitable choice than WebSockets (although being able to provide support for protocols that may be considered to be superceded is important); none of the following are implemented by rust-libp2p
+- WebRTC used for real-time interactive media applications such as video conferencing and [livepeer](https://livepeer.org/); 
+- [SCTP](https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol) would also be useful for livepeer and other multihoming applications like videoconferencing, as well as, like UDP, performance oriented applications. Note that WebRTC uses SCTP. Useful and was initially mainly used for telecom applications. Needs to be over UDP as OSes don't support direct SCTP transmission. Also used for mediating network access in the [Diameter protocol](https://en.wikipedia.org/wiki/Diameter_(protocol)), and for [reliable server pooling](https://en.wikipedia.org/wiki/Reliable_Server_Pooling) (less useful for P2P).
+- TCP Remy; UDT; UTP
     iii) What is an example scenarios where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the a transport protocol in the network layer of the communication model?
     iv) What protocol(s) would we be mounting on top of libp2p with the connection?
     v) What type of connection would we be using?
