@@ -20,7 +20,7 @@ As noted above, I expect that `libp2p-tcp-transport` with TCP/IP should suffice;
 For TCP, 443 for HTTP over TLS (HTTPS) and 80 for HTTP. [Websockets can also work over these ports](https://en.wikipedia.org/wiki/WebSocket).
 
     ii) What is an example scenario where we’ll be protocol multiplexing multiple transport protocols (i.e. UTP, UDT, WebSockets, SCTP, WebRTC, TCP Remy) through a single port?
-This is defined by the end use. Since Ethereum can be used for virtually any economic or governance tx, I imagine that there would be many examples where multiplexing would be useful, e.g.:
+This is defined by the end use. So we can let dapp developers use what is available in rust-libp2p, and develoop other modules, as needed, by popular demand, and as aligns with other priorities. Since Ethereum can be used for virtually any economic or governance tx, I imagine that there would be many examples where multiplexing would be useful, e.g.:
 - TCP/IP for conventional web browsing (e.g. in Mist); 
 - see [here](https://www.infoworld.com/article/2609720/application-development/9-killer-uses-for-websockets.html) for 9 applications of WebSockets, similarly used for real-time applications—note that this is outdated and WebRTC is now probably a more suitable choice than WebSockets (although being able to provide support for protocols that may be considered to be superceded is important); none of the following are implemented by rust-libp2p
 - WebRTC used for real-time interactive media applications such as video conferencing and [livepeer](https://livepeer.org/); 
