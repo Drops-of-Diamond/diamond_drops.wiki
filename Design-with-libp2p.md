@@ -7,6 +7,8 @@ Please review the following questions that I've prepared after reading through t
     * https://github.com/libp2p/specs/blob/master/2-state-of-the-art.md#22-categorizing-the-network-stack-protocols-by-solutions
     * https://github.com/libp2p/specs/blob/master/9-references.md
 
+Generally I would say that we try to use the [modules/crates implemented in Rust already](https://github.com/libp2p/rust-libp2p/issues/187), only developing a new module as needed. For security models, this can be found [here](https://github.com/ethereum/wiki/wiki/Sharding-FAQ#what-are-the-security-models-that-we-are-operating-under). For network size, this is still under R&D, but there could be 100 shards or up to [2^9 (512) shards](https://ethresear.ch/t/registrations-shard-count-and-shuffling/2129), either all in one [torus shaped network](https://ethresear.ch/t/torus-shaped-sharding-network/1720) or each with a separate network. Each shard could have up to [2^10 proposers](https://ethresear.ch/t/registrations-shard-count-and-shuffling/2129) each of which need to run a full node for that shard, so that is up to 2^10 full nodes per shard, and 2^19 (524288) nodes in total.
+
 2) What collection of transport protocols will we be running libp2p protocol over?
 * Reference: https://github.com/libp2p/specs/blob/master/3-requirements.md#31-transport-agnostic
 
