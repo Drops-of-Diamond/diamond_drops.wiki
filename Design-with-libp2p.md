@@ -26,7 +26,7 @@ This is defined by the end use. So we can let dapp developers use what is availa
 - see [here](https://www.infoworld.com/article/2609720/application-development/9-killer-uses-for-websockets.html) for 9 applications of WebSockets, similarly used for real-time applications—note that this is outdated and WebRTC is now probably a more suitable choice than WebSockets (although being able to provide support for protocols that may be considered to be superceded is important); none of the following are implemented by rust-libp2p
 - WebRTC used for real-time interactive media applications such as video conferencing and [livepeer](https://livepeer.org/); 
 - [SCTP](https://en.wikipedia.org/wiki/Stream_Control_Transmission_Protocol) would also be useful for livepeer and other multihoming applications like videoconferencing, as well as, like UDP, performance oriented applications. Note that WebRTC uses SCTP. Useful and was initially mainly used for telecom applications. Needs to be over UDP as OSes don't support direct SCTP transmission. Also used for mediating network access in the [Diameter protocol](https://en.wikipedia.org/wiki/Diameter_(protocol)), and for [reliable server pooling](https://en.wikipedia.org/wiki/Reliable_Server_Pooling) (less useful for P2P).
-- [TCP Remy](http://web.mit.edu/remy/) looks interesting!
+- [TCP Remy](http://web.mit.edu/remy/) looks interesting! I also had a quick look at the [Xavier paper](https://www.debugmind.com/xavier.pdf) which is more useful for general uses rather than being designed for specific topologies, and sent an email to the author asking some questions.
 - UDT; UTP
 
   iii) What is an example scenario where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the transport protocol in the network layer of the communication model?
@@ -48,6 +48,8 @@ UDP could be used for ENS (that said with not being an expert with ENS or DNS), 
 I feel like this may have largely been answered above, i.e. it's up to dapp developers to choose or lobby if unsupported.
 
    v) What type of connection would we be using?
+
+
    
 vi) What platforms and network setups will we need libp2p to support?
     
