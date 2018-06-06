@@ -31,7 +31,7 @@ This is defined by the end use. So we can let dapp developers use what is availa
 
   iii) What is an example scenario where we'll be multiplexing reliable stream(s) or unreliable datagram(s) in a connection from an IPFS node to other node(s) on the transport protocol in the network layer of the communication model?
 
-Like above, UDP is not implemented in rust-libp2p. Unreliable datagram protocols are used in many applications where performance is is more important than reliability.
+Like above, UDP is not implemented in rust-libp2p, so that still has to be done in order to be able to do this. Unreliable datagram protocols are used in many applications where performance is is more important than reliability.
 
 > UDP is suitable for purposes where error checking and correction are either not necessary or are performed in the application; UDP avoids the overhead of such processing in the protocol stack. Time-sensitive applications often use UDP because dropping packets is preferable to waiting for packets delayed due to retransmission, which may not be an option in a real-time system. — https://en.wikipedia.org/wiki/User_Datagram_Protocol
 
