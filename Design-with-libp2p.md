@@ -49,17 +49,29 @@ I feel like this may have largely been answered above, i.e. it's up to dapp deve
 
    v) What type of connection would we be using?
 
+Could be similar to (plus similar to above):
 
+> This may be a single TCP or UDP port, or a single connection through WebSockets or WebRTC. In a sense, the role of the TCP/UDP network stack -- i.e. multiplexing applications and connections -- may now be forced to happen at the application level.
    
 vi) What platforms and network setups will we need libp2p to support?
+
+Similar to as above: use [what we have](https://github.com/libp2p/rust-libp2p/issues/187), implement as needed/per priorities.
     
 vii) How will we build a multiaddr-based network package module like go-multiaddr-net in Rust, for IPFS to delegate the transport dialing to, and for scoping the implementation of other transport protocols.
+
+https://github.com/multiformats/rust-multiaddr
     
 viii) What portable format encodings do we need to use for protocol messages (i.e. protobuf)?
+
+See https://github.com/libp2p/specs/blob/master/7-properties.md#755-portable-encodings, "this has so far not been needed. For now, we use protobuf for all protocol messages exclusively." Rust doesn't have a multicodec.
     
 ix) What are scenarios when we will use multistream, multistream-select, and Stream Multiplexing? What default multiplexor will we use with Stream Multiplexing (i.e. HTTP/2, SPDY, QUIC, or SSH)?
+
+This is application defined. rust-libp2p only has multistream-select. I imagine HTTP2 would be the default.
     
 x) How will we use Multicodecs for each IPFS Protocol that we use?
+
+See above.
 
 * References: 
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#32-multi-multiplexing
@@ -71,21 +83,61 @@ x) How will we use Multicodecs for each IPFS Protocol that we use?
 
 4)
     i) How do we need to encrypt communications on libp2p for security in our implementation? Under what scenarios would users not need to operate with encrypted communications?
+
+Depends on the dapp.
+
     ii) Is libp2p's application of cyphers with only a minimal portion of the whole TLS standard used sufficient for our implementation?
+
+I don't know, I guess it depends on the application, but 
+
+> Since the libp2p model begins with keys, libp2p only needs to apply ciphers.
+
 * References:
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#33-encryption
     * https://github.com/libp2p/specs/blob/master/7-properties.md#756-secure-communications
 
 5)
     i) How will users running a node behind a NAT traverse it in order to establish connections to peers in our implementation of libp2p's IPFS? 
+
+rust-libp2p doesn't seem to implempent NAT traversal (which it SHOULD), but it does implement a relay protocol (which it MUST).
+
+Then again, there's these results:
+- https://github.com/libp2p/rust-libp2p/search?utf8=%E2%9C%93&q=nat_traversal&type=
+
     ii) Will we use libp2p's ICE-like protocol for full NAT traversal or will we use a different NAT traversal library instead of libnice, such as libwebrtc or natty? 
+
+Undecided, we can address that as needed, but I'd say that implementing gossipsub is more important.
+
     iii) How will we check if our implementation of NAT traversal is interoperable?
+
+Due to protobuf (using the same proto file) I think this should be fairly straightforward, but we could talk to libp2p if/when we get to implementing this. The above implementation uses protobuf (message.proto), so if has the same file as other libp2p implementations that's a good start. However it appears that a test suite for NAT traversal is missing [here](https://github.com/libp2p/specs/blob/master/6-interfaces.md), I've created an issue [here](https://github.com/libp2p/specs/issues/70).
+
     iv) How will we implement optional fallback to connection relaying communication as a transport that may be turned off by users to ensure a full connectivity graph?
+
+rust-libp2p recently implemented a relay protocol which we'd use.
+
+https://github.com/libp2p/rust-libp2p/tree/master/relay
+
 * References: 
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#34-nat-traversal
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#35-relay
 
 6) What network topologies will we be using for our system's routing mechanisms, peer discovery, and message propagation?
+
+This partly depends on whether we have one torus network or a network for each shard, but it would be one of the topology types other than centralized, although the current network is structured.
+
+> Ethereum’s P2P network layer (which is usually modeled as a structured graph like Kademlia DHT)—https://hackernoon.com/eclipse-attacks-on-blockchains-peer-to-peer-network-26a62f85f11
+
+Gossipsub also has a peer connected to a list of other peers, also indicating a structured network.
+
+Routing: rust-libp2p uses [Kademlia DHT](https://github.com/libp2p/rust-libp2p/blob/master/kad/src/lib.rs). Note that mDNS is used for LANs, which is a lower priority for Ethereum.
+
+peer discovery: we can rule out mDNS-discovery as a low priority;
+
+"Random-Walk is a Discovery Protocol for DHTs" ([source](https://github.com/libp2p/specs/blob/master/4-architecture.md#442-random-walk)), thus random-walk would be appropriate for kademlia. [There is no result for the term in rust-libp2p](https://github.com/libp2p/rust-libp2p/search?utf8=%E2%9C%93&q=random-walk&type=). I don't like bootstrap nodes as it requires some trust, and is more centralized and attack-prone.
+
+message propagation: gossipsub
+
 * References: 
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#36-enable-several-network-topologies
     * https://github.com/libp2p/specs/blob/master/6-interfaces.md#6-interfaces
@@ -96,6 +148,9 @@ x) How will we use Multicodecs for each IPFS Protocol that we use?
 Reference: https://github.com/libp2p/specs/blob/master/3-requirements.md#37-resource-discovery
 
 8) What libp2p messaging protocols will we let users use after they open a new stream and register a stream handler and why?
+
+Gossipsub, to be implemented. Again, floodsub is inefficient (floods to all peers), although it is more secure, while gossipsub connects to a list of other peers for dialing and listening, so it's more efficient.
+
 * References: 
     * https://github.com/libp2p/specs/blob/master/3-requirements.md#37-resource-discovery
     * https://github.com/libp2p/specs/blob/master/7-properties.md#71-communication-model---streams
