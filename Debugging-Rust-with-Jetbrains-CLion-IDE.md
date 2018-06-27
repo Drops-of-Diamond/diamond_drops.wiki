@@ -46,6 +46,16 @@
       * Grow/Shrink Selection - ALT + UP/DOWN
   * Quick Documentation on Hover - FN + F1 (View > Quick Documentation)
 
+* Troubleshooting
+  * Problem 1: `error: Rust toolchain not found` shown with Run > Edit Configuration
+    * Solution: Manually create file in hidden Jetbrains configuration folder .idea/misc.xml and add the following contents, then re-open the project:
+```
+<component name="RustProjectSettings">
+    <option name="toolchainHomeDirectory" value="$USER_HOME$/.cargo/bin" />
+    <option name="useCargoCheckAnnotator" value="true" />
+</component>
+```
+
 * References
   * https://blog.jetbrains.com/clion/2018/03/from-cpp-to-native-development-rust-and-fortran-plugins-in-clion/#rust
   * https://intellij-rust.github.io/docs/quick-start.html
